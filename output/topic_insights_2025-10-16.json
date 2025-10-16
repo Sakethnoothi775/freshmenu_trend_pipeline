@@ -1,0 +1,15 @@
+{
+  "emerging_topics": {},
+  "recommendations": [
+    {
+      "action": "schedule_review",
+      "topics": [
+        "Order Delivery Issues",
+        "Order Cancellation",
+        "Customer Support Quality Issues"
+      ],
+      "reason": "High-frequency topics require regular monitoring and potential action"
+    }
+  ],
+  "alerts": []
+}
